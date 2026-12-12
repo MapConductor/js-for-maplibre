@@ -7,7 +7,7 @@ const require = createRequire(import.meta.url);
 const { version } = require('maplibre-gl/package.json') as { version: string };
 
 export default defineConfig({
-  entry: ['src/index.ts'],
+  entry: ['src/index.ts', 'src/state.ts'],
   format: ['cjs', 'esm'],
   dts: true,
   clean: true,
